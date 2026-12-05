@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Space Grotesk";
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url("/fonts/space-grotesk.woff2") format("woff2-variations");
+}
+
+@theme {
+  --font-sans: "Space Grotesk", system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --color-lime: #b9ff66;
+  --color-lime-soft: #c8ff8b;
+  --color-ink: #191a23;
+  --color-ink-soft: #292a32;
+  --color-mist: #f3f3f3;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: #000;
+  background: #fff;
+  -webkit-font-smoothing: antialiased;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+h1, h2, h3 {
+  font-weight: 500;
+}
+
+::selection {
+  background: var(--color-lime);
+  color: var(--color-ink);
+}
+
+/* Green highlight behind a heading word, as in the Figma design */
+.hl {
+  background: var(--color-lime);
+  padding: 0 7px;
+  border-radius: 6px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+.hl-white {
+  background: #fff;
+  padding: 0 7px;
+  border-radius: 6px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
